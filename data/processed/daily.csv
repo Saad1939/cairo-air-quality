@@ -1090,3 +1090,4 @@ date,pm2_5_mean,pm2_5_max,pm10_mean,pm10_max,dust_mean,aqi_max,hours_above_who,h
 2026-12-24,86.7,207.4,221.7,446.8,157.7,182,24,14,4.7,20.6,38.0,0.0,Unhealthy,True,True
 2026-12-25,54.6,91.4,139.2,305.7,96.7,178,24,9,6.8,19.8,45.0,0.0,Unhealthy,True,True
 2026-12-26,47.5,130.5,87.8,225.1,17.1,143,19,4,4.0,16.1,64.0,0.0,Unhealthy for sensitive groups,False,True
+2026-12-27,38.8,103.7,102.1,251.5,63.3,143,20,6,10.8,15.1,52.0,0.0,Unhealthy for sensitive groups,True,True
